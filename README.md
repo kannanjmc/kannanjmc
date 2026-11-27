@@ -179,4 +179,4 @@ I'm passionate about building with **AI, GenAI, real-time data, fraud prevention
 
 If you're hiring for senior/staff/lead engineering roles — or want to collaborate on interesting problems — feel free to reach out!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kannan-natarajan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)]([https://www.linkedin.com/in/kannan-natarajan])
